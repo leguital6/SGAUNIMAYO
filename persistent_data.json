@@ -1,0 +1,1307 @@
+{
+  "periods": [
+    {
+      "id": "per-2026a",
+      "name": "Primer Semestre 2026 (2026-I)",
+      "active": false,
+      "enrollmentStartDate": "2026-01-01",
+      "enrollmentEndDate": "2026-02-01"
+    },
+    {
+      "id": "per-2025b",
+      "name": "Segundo Semestre 2025 (2025-II)",
+      "active": false
+    },
+    {
+      "id": "per-1782564263047",
+      "name": "2026-2",
+      "active": true,
+      "enrollmentStartDate": "2026-07-18",
+      "enrollmentEndDate": "2026-07-21"
+    }
+  ],
+  "users": [
+    {
+      "id": "usr-admin1",
+      "name": "Dra. Liliana Restrepo",
+      "email": "admin@colegio.edu.co",
+      "role": "admin",
+      "code": "ADM-001"
+    },
+    {
+      "id": "usr-doc1",
+      "name": "Prof. Alejandro Gómez",
+      "email": "docente@colegio.edu.co",
+      "role": "teacher",
+      "code": "DOC-001"
+    },
+    {
+      "id": "usr-1781625672023",
+      "name": "Jaider Leonardo Guiral",
+      "email": "guiraljaider@gmail.com",
+      "role": "student",
+      "code": "1022940061",
+      "financialBlocked": false
+    },
+    {
+      "id": "usr-1782534235171",
+      "name": "Iker Mathias Diaz",
+      "email": "jguiral@universidadmayor.edu.co",
+      "role": "teacher",
+      "code": "1022",
+      "password": "123"
+    },
+    {
+      "id": "usr-1782836486569",
+      "name": "Paula Gabriela Camelo Carreño",
+      "email": "pcamelo@universidadmayor.edu.co",
+      "role": "student",
+      "code": "PCAMELO",
+      "password": "123"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "sub-1781625590265",
+      "name": "PROCESAL CIVIL ESPECIAL",
+      "code": "CIV1",
+      "teacherId": "usr-doc1",
+      "periodId": "per-2026a",
+      "schedules": [
+        {
+          "day": "Martes",
+          "startTime": "12:00",
+          "endTime": "15:00"
+        }
+      ]
+    },
+    {
+      "id": "sub-1781632263161",
+      "name": "Trabajo de grado 1",
+      "code": "TR1",
+      "teacherId": "usr-doc1",
+      "periodId": "per-2026a",
+      "schedules": [
+        {
+          "day": "Miércoles",
+          "startTime": "12:00",
+          "endTime": "15:00"
+        }
+      ]
+    },
+    {
+      "id": "sub-1781632272937",
+      "name": "Derecho penal especial",
+      "code": "P1ES",
+      "teacherId": "usr-doc1",
+      "periodId": "per-2026a",
+      "schedules": [
+        {
+          "day": "Jueves",
+          "startTime": "15:00",
+          "endTime": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "sub-1781632306048",
+      "name": "Derecho procesal administrativo",
+      "code": "ADMIN",
+      "teacherId": "usr-doc1",
+      "periodId": "per-2026a",
+      "schedules": [
+        {
+          "day": "Jueves",
+          "startTime": "12:00",
+          "endTime": "15:00"
+        }
+      ]
+    },
+    {
+      "id": "sub-1781632325701",
+      "name": "Consultorio jurídico 1 consultorio",
+      "code": "CONJ1",
+      "teacherId": "usr-doc1",
+      "periodId": "per-2026a",
+      "schedules": [
+        {
+          "day": "Viernes",
+          "startTime": "12:00",
+          "endTime": "15:00"
+        }
+      ]
+    },
+    {
+      "id": "sub-1781979868882",
+      "name": "Títulos Valores",
+      "code": "TIVA5",
+      "teacherId": "usr-doc1",
+      "periodId": "per-1781839650333",
+      "area": "Derecho Privado"
+    },
+    {
+      "id": "sub-1781979898177",
+      "name": "Derecho Procesal Penal",
+      "code": "PRPE7",
+      "teacherId": "usr-doc1",
+      "periodId": "per-1781839650333",
+      "area": "Derecho Penal"
+    },
+    {
+      "id": "sub-1781979931599",
+      "name": "Teoría General de la Prueba",
+      "code": "TGDLP2",
+      "teacherId": "usr-doc1",
+      "periodId": "per-1781839650333",
+      "area": "Derecho Procesal"
+    },
+    {
+      "id": "sub-1781979951046",
+      "name": "Consultorio Jurídico 3",
+      "code": "CJ39",
+      "teacherId": "usr-doc1",
+      "periodId": "per-1781839650333",
+      "area": "Prácticas"
+    },
+    {
+      "id": "sub-1782533260767",
+      "name": "Electiva 1",
+      "code": "EL19",
+      "teacherId": "usr-doc1",
+      "periodId": "per-1782531681197",
+      "area": "Electivas"
+    },
+    {
+      "id": "sub-1782564346134",
+      "name": "Derecho de Sucesiones",
+      "code": "DESU1",
+      "teacherId": "usr-1782534235171",
+      "periodId": "per-1782564263047",
+      "area": "Derecho Privado",
+      "disabled": false
+    },
+    {
+      "id": "sub-1782564882377",
+      "name": "Derecho Procesal Penal",
+      "code": "PRPE1",
+      "teacherId": "usr-1782534235171",
+      "periodId": "per-1782564263047",
+      "area": "Derecho Penal"
+    },
+    {
+      "id": "sub-1782564893749",
+      "name": "Títulos Valores",
+      "code": "TIVA8",
+      "teacherId": "usr-1782534235171",
+      "periodId": "per-1782564263047",
+      "area": "Derecho Privado"
+    },
+    {
+      "id": "sub-1782564905969",
+      "name": "Criminología y Política Criminal",
+      "code": "CYPC4",
+      "teacherId": "usr-1782534235171",
+      "periodId": "per-1782564263047",
+      "area": "Derecho Penal"
+    },
+    {
+      "id": "sub-1782564936489",
+      "name": "Teoría General de la Prueba",
+      "code": "TGDLP7",
+      "teacherId": "usr-1782534235171",
+      "periodId": "per-1782564263047",
+      "area": "Derecho Procesal"
+    },
+    {
+      "id": "sub-1782564955904",
+      "name": "Consultorio Jurídico 2",
+      "code": "CJ22",
+      "teacherId": "usr-1782534235171",
+      "periodId": "per-1782564263047",
+      "area": "Prácticas"
+    },
+    {
+      "id": "sub-1782564977945",
+      "name": "Derecho Internacional Público",
+      "code": "INPU2",
+      "teacherId": "usr-1782534235171",
+      "periodId": "per-1782564263047",
+      "area": "Derecho Público"
+    },
+    {
+      "id": "sub-1782564987608",
+      "name": "Trabajo de grado 2",
+      "code": "TG27",
+      "teacherId": "usr-1782534235171",
+      "periodId": "per-1782564263047",
+      "area": "Área de Investigación"
+    },
+    {
+      "id": "sub-1782565017011",
+      "name": "Electiva 7",
+      "code": "EL78",
+      "teacherId": "usr-1782534235171",
+      "periodId": "per-1782564263047",
+      "area": "Electivas"
+    },
+    {
+      "id": "sub-1782565027587",
+      "name": "Electiva 8",
+      "code": "EL87",
+      "teacherId": "usr-1782534235171",
+      "periodId": "per-1782564263047",
+      "area": "Electivas"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "enr-1781980123456",
+      "studentId": "usr-1781625672023",
+      "subjectId": "sub-1781979951046"
+    },
+    {
+      "id": "enr-1781980126679",
+      "studentId": "usr-1781625672023",
+      "subjectId": "sub-1781979868882"
+    },
+    {
+      "id": "enr-1781980128085",
+      "studentId": "usr-1781625672023",
+      "subjectId": "sub-1781979898177"
+    },
+    {
+      "id": "enr-1781980129417",
+      "studentId": "usr-1781625672023",
+      "subjectId": "sub-1781979931599"
+    }
+  ],
+  "deadlines": [
+    {
+      "corteId": 1,
+      "name": "Primer Corte (30%)",
+      "startDate": "2026-08-10",
+      "endDate": "2026-08-21"
+    },
+    {
+      "corteId": 2,
+      "name": "Segundo Corte (30%)",
+      "startDate": "2026-10-05",
+      "endDate": "2026-10-16"
+    },
+    {
+      "corteId": 3,
+      "name": "Tercer Corte (40%)",
+      "startDate": "2026-11-23",
+      "endDate": "2026-11-28"
+    }
+  ],
+  "grades": [
+    {
+      "studentId": "usr-est1",
+      "subjectId": "sub-mat",
+      "corte1": 2.8,
+      "corte2": 3.1,
+      "corte3": null,
+      "finalGrade": null,
+      "needsRecovery": true,
+      "recovered": false,
+      "observation": "Presenta dificultades en álgebra, requiere plan de mejoramiento."
+    },
+    {
+      "studentId": "usr-est1",
+      "subjectId": "sub-cien",
+      "corte1": 4.2,
+      "corte2": 3.8,
+      "corte3": null,
+      "finalGrade": null,
+      "needsRecovery": false,
+      "recovered": false,
+      "observation": ""
+    },
+    {
+      "studentId": "usr-est1",
+      "subjectId": "sub-esp",
+      "corte1": 3.5,
+      "corte2": 3.6,
+      "corte3": null,
+      "finalGrade": null,
+      "needsRecovery": false,
+      "recovered": false,
+      "observation": ""
+    },
+    {
+      "studentId": "usr-est2",
+      "subjectId": "sub-mat",
+      "corte1": 4.8,
+      "corte2": 4.6,
+      "corte3": null,
+      "finalGrade": null,
+      "needsRecovery": false,
+      "recovered": false,
+      "observation": "Excelente participación académica."
+    },
+    {
+      "studentId": "usr-est2",
+      "subjectId": "sub-cien",
+      "corte1": 4.5,
+      "corte2": 4.2,
+      "corte3": null,
+      "finalGrade": null,
+      "needsRecovery": false,
+      "recovered": false,
+      "observation": ""
+    },
+    {
+      "studentId": "usr-est3",
+      "subjectId": "sub-mat",
+      "corte1": 1.8,
+      "corte2": 2.2,
+      "corte3": null,
+      "finalGrade": 3.3,
+      "needsRecovery": true,
+      "recovered": true,
+      "observation": "Recuperado con plan de mejoramiento"
+    },
+    {
+      "studentId": "usr-est3",
+      "subjectId": "sub-cien",
+      "corte1": 3.5,
+      "corte2": 3.8,
+      "corte3": null,
+      "finalGrade": null,
+      "needsRecovery": false,
+      "recovered": false,
+      "observation": ""
+    },
+    {
+      "studentId": "usr-1781625672023",
+      "subjectId": "sub-1781979868882",
+      "corte1": 0,
+      "corte2": 0,
+      "corte3": 0,
+      "finalGrade": 0,
+      "needsRecovery": false,
+      "recovered": false,
+      "observation": "",
+      "fallasC1": 0,
+      "fallasC2": 0,
+      "fallasC3": 12,
+      "fallasPermitidoCorregirC1": false,
+      "fallasPermitidoCorregirC2": false,
+      "fallasPermitidoCorregirC3": false
+    },
+    {
+      "studentId": "usr-1781625672023",
+      "subjectId": "sub-1781979951046",
+      "corte1": null,
+      "corte2": null,
+      "corte3": null,
+      "finalGrade": null,
+      "needsRecovery": false,
+      "recovered": false,
+      "observation": "Estimado estudiante, asistir a plan de mejoramiento corre 1 | Recuperado (Calificación ajustada a 3.3)",
+      "fallasC1": 0,
+      "fallasC2": 0,
+      "fallasC3": 0,
+      "fallasPermitidoCorregirC1": false,
+      "fallasPermitidoCorregirC2": false,
+      "fallasPermitidoCorregirC3": false
+    }
+  ],
+  "historicalGrades": [
+    {
+      "id": "hist-2023i-1",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Laboral Individual",
+      "area": "Derecho Laboral",
+      "grade": 4,
+      "periodName": "2023-I"
+    },
+    {
+      "id": "hist-2023i-2",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Romano",
+      "area": "Derecho Privado",
+      "grade": 4.6,
+      "periodName": "2023-I"
+    },
+    {
+      "id": "hist-2023i-3",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Dimensión Social - Expedición al Post-Conflicto",
+      "area": "Electivas",
+      "grade": 4.6,
+      "periodName": "2023-I"
+    },
+    {
+      "id": "hist-2023i-4",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Inglés 1",
+      "area": "Inglés",
+      "grade": 3.9,
+      "periodName": "2023-I"
+    },
+    {
+      "id": "hist-2023i-5",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Introducción al Derecho",
+      "area": "Sociohumanística",
+      "grade": 4.9,
+      "periodName": "2023-I"
+    },
+    {
+      "id": "hist-2023i-6",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Metodología General de la Investigación",
+      "area": "Área de Investigación",
+      "grade": 4.7,
+      "periodName": "2023-I"
+    },
+    {
+      "id": "hist-2023i-7",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Taller de Vivencia de los Valores",
+      "area": "Sociohumanística",
+      "grade": 4.7,
+      "periodName": "2023-I"
+    },
+    {
+      "id": "hist-2023i-8",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Teoría Constitucional y del Estado",
+      "area": "Derecho Público",
+      "grade": 4.9,
+      "periodName": "2023-I"
+    },
+    {
+      "id": "hist-2023ii-1",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Civil de la Familia y la Infancia y Adolescencia",
+      "area": "Derecho Privado",
+      "grade": 4.4,
+      "periodName": "2023-II"
+    },
+    {
+      "id": "hist-2023ii-2",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Civil, General y de las Personas",
+      "area": "Derecho Privado",
+      "grade": 4.4,
+      "periodName": "2023-II"
+    },
+    {
+      "id": "hist-2023ii-3",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Laboral Colectivo",
+      "area": "Derecho Laboral",
+      "grade": 4.8,
+      "periodName": "2023-II"
+    },
+    {
+      "id": "hist-2023ii-4",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Dimensión Axiológico-Cognitiva - Fundamentos de Derechos Humanos",
+      "area": "Electivas",
+      "grade": 4.4,
+      "periodName": "2023-II"
+    },
+    {
+      "id": "hist-2023ii-5",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Pedagogía del DERECHO",
+      "area": "Electivas",
+      "grade": 4.3,
+      "periodName": "2023-II"
+    },
+    {
+      "id": "hist-2023ii-6",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Filosofía del Derecho",
+      "area": "Sociohumanística",
+      "grade": 4.2,
+      "periodName": "2023-II"
+    },
+    {
+      "id": "hist-2023ii-7",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Historia de las Ideas Políticas",
+      "area": "Derecho Público",
+      "grade": 4.5,
+      "periodName": "2023-II"
+    },
+    {
+      "id": "hist-2023ii-8",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Inglés 2",
+      "area": "Inglés",
+      "grade": 4.6,
+      "periodName": "2023-II"
+    },
+    {
+      "id": "hist-2023ii-9",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Seminario Investigación segundo curso",
+      "area": "Área de Investigación",
+      "grade": 4.6,
+      "periodName": "2023-II"
+    },
+    {
+      "id": "hist-2024i-1",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Constitucional Colombiano",
+      "area": "Derecho Público",
+      "grade": 4.3,
+      "periodName": "2024-I"
+    },
+    {
+      "id": "hist-2024i-2",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Inglés 3",
+      "area": "Inglés",
+      "grade": 4.5,
+      "periodName": "2024-I"
+    },
+    {
+      "id": "hist-2024i-3",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Lógica Jurídica",
+      "area": "Sociohumanística",
+      "grade": 4.3,
+      "periodName": "2024-I"
+    },
+    {
+      "id": "hist-2024i-4",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Seguridad Social",
+      "area": "Derecho Laboral",
+      "grade": 4.3,
+      "periodName": "2024-I"
+    },
+    {
+      "id": "hist-2024i-5",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Seminario Investigación 2",
+      "area": "Área de Investigación",
+      "grade": 4.8,
+      "periodName": "2024-I"
+    },
+    {
+      "id": "hist-2024i-6",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Sociología Jurídica",
+      "area": "Sociohumanística",
+      "grade": 4.9,
+      "periodName": "2024-I"
+    },
+    {
+      "id": "hist-2024ii-1",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Administrativo General",
+      "area": "Derecho Público",
+      "grade": 3.4,
+      "periodName": "2024-II"
+    },
+    {
+      "id": "hist-2024ii-2",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Civil de los bienes",
+      "area": "Derecho Privado",
+      "grade": 3.6,
+      "periodName": "2024-II"
+    },
+    {
+      "id": "hist-2024ii-3",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Comercial y de las Sociedades",
+      "area": "Derecho Privado",
+      "grade": 4,
+      "periodName": "2024-II"
+    },
+    {
+      "id": "hist-2024ii-4",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Laboral Administrativo",
+      "area": "Derecho Público",
+      "grade": 3.4,
+      "periodName": "2024-II"
+    },
+    {
+      "id": "hist-2024ii-5",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Procesal Laboral",
+      "area": "Derecho Laboral",
+      "grade": 4.3,
+      "periodName": "2024-II"
+    },
+    {
+      "id": "hist-2024ii-6",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho y Género",
+      "area": "Electivas",
+      "grade": 3.9,
+      "periodName": "2024-II"
+    },
+    {
+      "id": "hist-2024ii-7",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Seminario Investigación 3",
+      "area": "Área de Investigación",
+      "grade": 5,
+      "periodName": "2024-II"
+    },
+    {
+      "id": "hist-2025i-1",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derechos Administrativos Especiales",
+      "area": "Derecho Público",
+      "grade": 4.3,
+      "periodName": "2025-I"
+    },
+    {
+      "id": "hist-2025i-2",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Penal General",
+      "area": "Derecho Penal",
+      "grade": 4.4,
+      "periodName": "2025-I"
+    },
+    {
+      "id": "hist-2025i-3",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho de Policía",
+      "area": "Electivas",
+      "grade": 4.5,
+      "periodName": "2025-I"
+    },
+    {
+      "id": "hist-2025i-4",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Psicología Jurídica",
+      "area": "Electivas",
+      "grade": 4.5,
+      "periodName": "2025-I"
+    },
+    {
+      "id": "hist-2025i-5",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Civil de las Obligaciones",
+      "area": "Derecho Privado",
+      "grade": 3.7,
+      "periodName": "2025-I"
+    },
+    {
+      "id": "hist-2025i-6",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Seminario Investigación 4",
+      "area": "Área de Investigación",
+      "grade": 5,
+      "periodName": "2025-I"
+    },
+    {
+      "id": "hist-2025i-7",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Teoría General del Proceso",
+      "area": "Derecho Procesal",
+      "grade": 4.6,
+      "periodName": "2025-I"
+    },
+    {
+      "id": "hist-2025ii-1",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Ambiental",
+      "area": "Derecho Público",
+      "grade": 4.9,
+      "periodName": "2025-II"
+    },
+    {
+      "id": "hist-2025ii-2",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Procesal Civil",
+      "area": "Derecho Procesal",
+      "grade": 3.9,
+      "periodName": "2025-II"
+    },
+    {
+      "id": "hist-2025ii-3",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Ética Profesional",
+      "area": "Sociohumanística",
+      "grade": 4.7,
+      "periodName": "2025-II"
+    },
+    {
+      "id": "hist-2025ii-4",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Mecanismos Alternativos de Solución de Conflictos",
+      "area": "Prácticas",
+      "grade": 4.4,
+      "periodName": "2025-II"
+    },
+    {
+      "id": "hist-2025ii-5",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Civil de los Negocios Jurídicos y los Contratos",
+      "area": "Derecho Privado",
+      "grade": 4.6,
+      "periodName": "2025-II"
+    },
+    {
+      "id": "hist-2025ii-6",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Seminario Investigación 5",
+      "area": "Área de Investigación",
+      "grade": 5,
+      "periodName": "2025-II"
+    },
+    {
+      "id": "hist-2025ii-7",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Teoría del Delito",
+      "area": "Derecho Penal",
+      "grade": 4.6,
+      "periodName": "2025-II"
+    },
+    {
+      "id": "hist-2025ii-8",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Teoría Económica y Economía Colombiana",
+      "area": "Sociohumanística",
+      "grade": 3.9,
+      "periodName": "2025-II"
+    },
+    {
+      "id": "hist-2026i-1",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Procesal Civil Especial",
+      "area": "Derecho Procesal",
+      "grade": 4.2,
+      "periodName": "2026-I"
+    },
+    {
+      "id": "hist-2026i-2",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Trabajo de grado 1",
+      "area": "Área de Investigación",
+      "grade": 4.8,
+      "periodName": "2026-I"
+    },
+    {
+      "id": "hist-2026i-3",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Penal Especial",
+      "area": "Derecho Penal",
+      "grade": 4.1,
+      "periodName": "2026-I"
+    },
+    {
+      "id": "hist-2026i-4",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Derecho Procesal Administrativo",
+      "area": "Derecho Público",
+      "grade": 4.3,
+      "periodName": "2026-I"
+    },
+    {
+      "id": "hist-2026i-5",
+      "studentId": "usr-1781625672023",
+      "subjectName": "Consultorio Jurídico 1",
+      "area": "Prácticas",
+      "grade": 4.7,
+      "periodName": "2026-I"
+    },
+    {
+      "id": "paula-official-grade-1",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DERECHO LABORAL INDIVIDUAL",
+      "area": "Derecho Laboral",
+      "grade": 3.5,
+      "periodName": "2023-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-2",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DERECHO ROMANO",
+      "area": "Derecho Privado",
+      "grade": 4.3,
+      "periodName": "2023-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-3",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DIMENSIÓN SOCIAL - EXPEDICIÓN AL POST-CONFLICTO",
+      "area": "Electivas",
+      "grade": 4.6,
+      "periodName": "2023-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-4",
+      "studentId": "usr-1782836486569",
+      "subjectName": "INGLÉS I",
+      "area": "Inglés",
+      "grade": 3.7,
+      "periodName": "2023-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-5",
+      "studentId": "usr-1782836486569",
+      "subjectName": "INTRODUCCIÓN AL DERECHO",
+      "area": "Sociohumanística",
+      "grade": 5.0,
+      "periodName": "2023-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-6",
+      "studentId": "usr-1782836486569",
+      "subjectName": "METODOLOGÍA GENERAL DE LA INVESTIGACIÓN",
+      "area": "Área de Investigación",
+      "grade": 4.0,
+      "periodName": "2023-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-7",
+      "studentId": "usr-1782836486569",
+      "subjectName": "TALLER DE VIVENCIA DE LOS VALORES",
+      "area": "Sociohumanística",
+      "grade": 4.7,
+      "periodName": "2023-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-8",
+      "studentId": "usr-1782836486569",
+      "subjectName": "TEORÍA CONSTITUCIONAL Y DEL ESTADO",
+      "area": "Derecho Público",
+      "grade": 4.8,
+      "periodName": "2023-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-9",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DERECHO CIVIL FAMILIA, INFANCIA Y ADOLESCENCIA",
+      "area": "Derecho Privado",
+      "grade": 4.4,
+      "periodName": "2023-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-10",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DERECHO CIVIL GENERAL Y PERSONAS",
+      "area": "Derecho Privado",
+      "grade": 4.0,
+      "periodName": "2023-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-11",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DERECHO LABORAL COLECTIVO",
+      "area": "Derecho Laboral",
+      "grade": 4.3,
+      "periodName": "2023-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-12",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DIMENSIÓN AXIOLÓGICO-COGNITIVA - FUNDAMENTOS DE DERECHOS HUMANOS",
+      "area": "Electivas",
+      "grade": 4.4,
+      "periodName": "2023-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-13",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DERECHO DE LAS TECNOLOGÍAS DE LA INFORMACIÓN Y LA COMUNICACIÓN",
+      "area": "Electivas",
+      "grade": 3.7,
+      "periodName": "2023-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-14",
+      "studentId": "usr-1782836486569",
+      "subjectName": "FILOSOFÍA DEL DERECHO",
+      "area": "Sociohumanística",
+      "grade": 4.1,
+      "periodName": "2023-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-15",
+      "studentId": "usr-1782836486569",
+      "subjectName": "HISTORIA DE LAS IDEAS POLÍTICAS",
+      "area": "Derecho Público",
+      "grade": 4.5,
+      "periodName": "2023-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-16",
+      "studentId": "usr-1782836486569",
+      "subjectName": "INGLÉS II",
+      "area": "Inglés",
+      "grade": 4.8,
+      "periodName": "2023-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-17",
+      "studentId": "usr-1782836486569",
+      "subjectName": "SEMINARIO DE INVESTIGACIÓN I",
+      "area": "Área de Investigación",
+      "grade": 4.3,
+      "periodName": "2023-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-18",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DERECHO CONSTITUCIONAL COLOMBIANO",
+      "area": "Derecho Público",
+      "grade": 3.4,
+      "periodName": "2024-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-19",
+      "studentId": "usr-1782836486569",
+      "subjectName": "INGLÉS III",
+      "area": "Inglés",
+      "grade": 4.7,
+      "periodName": "2024-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-20",
+      "studentId": "usr-1782836486569",
+      "subjectName": "LÓGICA JURÍDICA",
+      "area": "Sociohumanística",
+      "grade": 4.3,
+      "periodName": "2024-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-21",
+      "studentId": "usr-1782836486569",
+      "subjectName": "SEGURIDAD SOCIAL",
+      "area": "Derecho Laboral",
+      "grade": 3.4,
+      "periodName": "2024-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-22",
+      "studentId": "usr-1782836486569",
+      "subjectName": "SEMINARIO DE INVESTIGACIÓN II",
+      "area": "Área de Investigación",
+      "grade": 4.5,
+      "periodName": "2024-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-23",
+      "studentId": "usr-1782836486569",
+      "subjectName": "SOCIOLOGÍA JURÍDICA",
+      "area": "Sociohumanística",
+      "grade": 4.0,
+      "periodName": "2024-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-24",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DERECHO ADMINISTRATIVO GENERAL",
+      "area": "Derecho Público",
+      "grade": 3.4,
+      "periodName": "2024-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-25",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DERECHO CIVIL BIENES",
+      "area": "Derecho Privado",
+      "grade": 3.0,
+      "periodName": "2024-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-26",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DERECHO PROCESAL LABORAL",
+      "area": "Derecho Laboral",
+      "grade": 4.3,
+      "periodName": "2024-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-27",
+      "studentId": "usr-1782836486569",
+      "subjectName": "BIOÉTICA Y DERECHO",
+      "area": "Electivas",
+      "grade": 3.5,
+      "periodName": "2024-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-28",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DERECHO Y GENERO",
+      "area": "Electivas",
+      "grade": 3.6,
+      "periodName": "2024-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-29",
+      "studentId": "usr-1782836486569",
+      "subjectName": "SEMINARIO DE INVESTIGACIÓN III",
+      "area": "Área de Investigación",
+      "grade": 4.6,
+      "periodName": "2024-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-30",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DERECHO ADMINISTRATIVO ESPECIAL",
+      "area": "Derecho Público",
+      "grade": 2.6,
+      "periodName": "2025-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-31",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DERECHO PENAL GENERAL",
+      "area": "Derecho Penal",
+      "grade": 4.0,
+      "periodName": "2025-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-32",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DERECHO DE POLICÍA",
+      "area": "Electivas",
+      "grade": 4.7,
+      "periodName": "2025-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-33",
+      "studentId": "usr-1782836486569",
+      "subjectName": "OBLIGACIONES",
+      "area": "Derecho Privado",
+      "grade": 2.9,
+      "periodName": "2025-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-34",
+      "studentId": "usr-1782836486569",
+      "subjectName": "SEMINARIO DE INVESTIGACIÓN IV",
+      "area": "Área de Investigación",
+      "grade": 5.0,
+      "periodName": "2025-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-35",
+      "studentId": "usr-1782836486569",
+      "subjectName": "TEORÍA GENERAL DEL PROCESO",
+      "area": "Derecho Procesal",
+      "grade": 3.1,
+      "periodName": "2025-1",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-36",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DERECHO ADMINISTRATIVO ESPECIAL",
+      "area": "Derecho Público",
+      "grade": 3.7,
+      "periodName": "2025-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-37",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DERECHO LABORAL ADMINISTRATIVO",
+      "area": "Derecho Público",
+      "grade": 4.5,
+      "periodName": "2025-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-38",
+      "studentId": "usr-1782836486569",
+      "subjectName": "DERECHO PROCESAL CIVIL GENERAL",
+      "area": "Derecho Procesal",
+      "grade": 3.1,
+      "periodName": "2025-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-39",
+      "studentId": "usr-1782836486569",
+      "subjectName": "PSICOLOGÍA JURÍDICA",
+      "area": "Electivas",
+      "grade": 3.5,
+      "periodName": "2025-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-40",
+      "studentId": "usr-1782836486569",
+      "subjectName": "MECANISMOS ALTERNATIVOS DE SOLUCION DE CONFLICTOS",
+      "area": "Prácticas",
+      "grade": 3.5,
+      "periodName": "2025-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-41",
+      "studentId": "usr-1782836486569",
+      "subjectName": "OBLIGACIONES",
+      "area": "Derecho Privado",
+      "grade": 3.7,
+      "periodName": "2025-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-42",
+      "studentId": "usr-1782836486569",
+      "subjectName": "SEMINARIO DE INVESTIGACIÓN V",
+      "area": "Área de Investigación",
+      "grade": 5.0,
+      "periodName": "2025-2",
+      "status": "pending_veracidad"
+    },
+    {
+      "id": "paula-official-grade-43",
+      "studentId": "usr-1782836486569",
+      "subjectName": "TEORÍA DEL DELITO",
+      "area": "Derecho Penal",
+      "grade": 4.7,
+      "periodName": "2025-2",
+      "status": "pending_veracidad"
+    }
+  ],
+  "extensionRequests": [],
+  "subjectRequests": [
+    {
+      "id": "subreq-1782481453867",
+      "teacherId": "usr-doc1",
+      "teacherName": "Prof. Alejandro Gómez",
+      "subjectName": "Trabajo de grado 2",
+      "area": "Área de Investigación",
+      "status": "rejected",
+      "requestDate": "2026-06-26"
+    }
+  ],
+  "helpDeskRequests": [
+    {
+      "id": "hdr-1781980227345",
+      "studentId": "usr-1781625672023",
+      "studentName": "Jaider Leonardo Guiral",
+      "studentCode": "1022940061",
+      "subjectId": "sub-1781979951046",
+      "subjectName": "Consultorio Jurídico 3",
+      "type": "second_evaluator",
+      "corteId": 3,
+      "description": "La asignatura debe ser dictada por un docente de consultorio 2",
+      "status": "resolved",
+      "requestDate": "2026-06-20",
+      "assignedTeacherId": "usr-doc1",
+      "reply": "Hola, debes hablar con tu coordinador para cancelar el componente temático o inscribir el componente 2"
+    },
+    {
+      "id": "hdr-1782172854645",
+      "studentId": "usr-1781625672023",
+      "studentName": "Jaider Leonardo Guiral",
+      "studentCode": "1022940061",
+      "subjectId": "",
+      "subjectName": "",
+      "type": "finance_unlock",
+      "corteId": 1,
+      "description": "Levantar bloqueo ",
+      "status": "rejected",
+      "requestDate": "2026-06-22",
+      "assignedTeacherId": "",
+      "reply": "Estimado estudiante, el pago aún no se refleja, de tal manera no puede levantarse el bloqueo "
+    },
+    {
+      "id": "corr-1782172918563",
+      "studentId": "usr-1781625672023",
+      "studentName": "Jaider Leonardo Guiral",
+      "studentCode": "1022940061",
+      "subjectId": "sub-1781632272937",
+      "subjectName": "Derecho penal especial",
+      "type": "grade_error",
+      "corteId": 2,
+      "description": "[CORRECCION DE NOTAS] No me deja subir notas",
+      "status": "resolved",
+      "assignedTeacherId": "usr-doc1",
+      "requestDate": "2026-06-22",
+      "reply": "Reclamación autorizada y resuelta."
+    }
+  ],
+  "teacherEvaluations": [
+    {
+      "id": "tev-1782532789910",
+      "studentId": "usr-1781625672023",
+      "subjectId": "sub-1781632325701",
+      "teacherId": "usr-doc1",
+      "q1": 5,
+      "q2": 5,
+      "q3": 5,
+      "comments": "",
+      "date": "2026-06-26"
+    }
+  ],
+  "enrollmentAuthorizations": [
+    {
+      "id": "auth-usr-1781625672023",
+      "studentId": "usr-1781625672023",
+      "authorizedComponents": [
+        "Derecho Penal",
+        "Prácticas",
+        "Electivas",
+        "Derecho Privado",
+        "Derecho Procesal",
+        "Área de Investigación"
+      ],
+      "authorizedSubjectIds": []
+    }
+  ],
+  "agendaItems": [],
+  "portalConfig": {
+    "portalName": "Universidad Colegio mayor Cundinamarca",
+    "portalLogo": "data:image/png;base64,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",
+    "systemName": "Sistema SGA",
+    "electiveNames": {
+      "Electiva 1": "Pedagogía del derecho ",
+      "Electiva 2": "Genero y derecho ",
+      "Electiva 3": "Policivo",
+      "Electiva 4": "Psicología jurídica ",
+      "Electiva 5": "Sistema INTERAMERICO derechos humanos",
+      "Electiva 6": "Inglés JURIDICO "
+    },
+    "footerText": "Jaider Leonardo Guiral Torres",
+    "secondEvaluationStartDate": "2026-06-27",
+    "secondEvaluationEndDate": "2026-06-27"
+  },
+  "announcements": [],
+  "secondEvaluations": [],
+  "lastSaved": 1782838389201
+}

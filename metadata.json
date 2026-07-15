@@ -1,0 +1,6 @@
+{
+  "name": "Sistema de Gestión Académica",
+  "description": "Plataforma de gestión académica para administración, docentes y estudiantes con control de cortes, fechas de notas, planes de mejoramiento e informes PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
